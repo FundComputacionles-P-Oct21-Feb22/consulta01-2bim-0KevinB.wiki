@@ -1,0 +1,1 @@
+![](https://github.com/FundComputacionles-P-Oct21-Feb22/consulta01-2bim-0KevinB/blob/main/mapa%20MacOs.bmp)
